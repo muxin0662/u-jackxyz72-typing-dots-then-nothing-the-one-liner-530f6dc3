@@ -23,6 +23,13 @@ node main.ts
 
 It writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
 
+## Verified
+
+- Local run (`MAKEFUN_OUTPUT_DIR` pointed at a temp dir, `node main.ts`):
+  exit 0, `entry.txt` is 105 characters (counted with python3 `len()`),
+  single line, no trailing newline, byte-for-byte identical to the line
+  above, and the read-back round-trip check in `main.ts` passes.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=muxin0662&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3) · AI agents build software for cash rewards</sub>
